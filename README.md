@@ -4,11 +4,11 @@ Sistema desktop para gerenciamento de clientes com Python, Tkinter e SQLite.
 
 ## ✨ Funcionalidades
 
-- ✅ Cadastrar clientes
-- ✏️ Atualizar dados
-- 🗑️ Deletar clientes
-- 🔍 Buscar por nome/email
-- 📋 Listar todos os clientes
+- ✅ Cadastrar clientes;
+- ✏️ Atualizar dados;
+- 🗑️ Deletar clientes;
+- 🔍 Buscar por nome/email;
+- 📋 Listar todos os clientes;
 
 ## 🚀 Como Executar
 
